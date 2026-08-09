@@ -1,0 +1,68 @@
+
+:root{
+  --bg: linear-gradient(135deg,#fffaf5,#fff2e6);
+  --card-bg: rgba(255,255,255,0.75);
+  --fg: #222;
+  --accent: #ff8a00; /* orange */
+  --danger: #ff3b3b;
+  --glass: rgba(255,255,255,0.25);
+  --glass-2: rgba(255,255,255,0.12);
+  --shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+body.theme-dark {
+  --bg: linear-gradient(180deg,#0b0b0b,#140202);
+  --card-bg: rgba(20,20,20,0.6);
+  --fg: #fff;
+  --accent: #ff3b3b; /* red */
+  --danger: #ff5151;
+  --glass: rgba(255,255,255,0.03);
+  --glass-2: rgba(255,255,255,0.02);
+  --shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+body{background:var(--bg);color:var(--fg);transition:background .4s ease,color .3s ease}
+.container-fluid, .container {max-width:1200px;margin:auto;padding:20px;}
+
+/* navbar */
+.navbar{background:transparent;padding:1rem 0}
+.brand {font-weight:800;font-size:1.25rem;letter-spacing:0.6px}
+
+/* hero */
+.hero {display:flex;gap:24px;align-items:center;padding:40px;border-radius:14px;background:linear-gradient(90deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));box-shadow:var(--shadow);backdrop-filter: blur(8px)}
+.hero-left {flex:1}
+.hero-title{font-size:2.2rem;margin:0 0 10px}
+.hero-sub{opacity:0.9;margin-bottom:16px}
+.cta {display:flex;gap:12px;margin-top:10px}
+
+.stat-card{background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.stat-card h3{margin:0;font-size:1.4rem}
+.stat-card p{margin:0;opacity:0.85}
+
+/* mini map */
+#miniMap{height:360px;border-radius:12px;overflow:hidden;border:4px solid rgba(255,255,255,0.04)}
+
+/* glass panel for legend */
+.legend-panel{position:relative;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.95),rgba(255,255,255,0.8));box-shadow:var(--shadow);}
+body.theme-dark .legend-panel{background:linear-gradient(180deg,rgba(0,0,0,0.6),rgba(0,0,0,0.5));}
+
+/* badges */
+.badge-sev {padding:6px 10px;border-radius:8px;font-weight:700;color:#fff}
+.badge-low{background:green}
+.badge-med{background:orange}
+.badge-high{background:red}
+
+/* admin & lists */
+.card-report{background:var(--card-bg);padding:14px;border-radius:12px;margin-bottom:12px;box-shadow:var(--shadow)}
+
+/* small utilities */
+.btn-glow{box-shadow:0 8px 30px rgba(255,138,0,0.12);border:none}
+.filter-pill{padding:8px 10px;border-radius:999px;background:var(--glass-2);cursor:pointer;margin-right:8px}
+
+/* responsive */
+@media(max-width:900px){
+  .hero{flex-direction:column}
+  #miniMap{height:260px}
+}

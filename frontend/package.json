@@ -1,0 +1,10 @@
+{
+  "name": "crime-heatmap-frontend-enhanced",
+  "version": "1.1.0",
+  "scripts": {
+    "start": "http-server ./ -p 8081 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
